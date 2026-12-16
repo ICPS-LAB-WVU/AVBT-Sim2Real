@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.idea/
+.vscode/
+*.pth
+*.pt
+*.ckpt
+datasets/
+outputs/
+checkpoints/
+.env
