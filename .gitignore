@@ -11,3 +11,4 @@ datasets/
 outputs/
 checkpoints/
 .env
+/Outputs/
