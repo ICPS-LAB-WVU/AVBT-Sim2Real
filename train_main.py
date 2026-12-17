@@ -7,11 +7,6 @@ from Additional_functions import ImageDataset, custom_image_data_loader, dsc_los
 import torch
 import torch.nn as nn
 from proposed_model.main_model import study4model
-from Ablation_study.study_1.main_model import study1
-from Ablation_study.study_3.main_model import study3
-from Models.Unet import UNet
-from Models.LSSmodel import LSSModel
-from Models.segment_anything.modeling.sam import Sam
 
 train_img = train_dir + 'camera_output/'
 train_gt = train_dir + 'top_view/'

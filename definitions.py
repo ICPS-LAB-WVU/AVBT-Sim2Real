@@ -1,7 +1,7 @@
 split_ratio = [70, 10, 20] #split ratio for [train, validation, testing] in %
 
 junction_name = "Mcdonald_junc/"
-yolowt_path = "Model_wt/mcdonald_yolo.pt"
+yolowt_path = "Outputs/Model_wt/mcdonald_yolo.pt"
 
 # junction_name = "Mcdonald_junc_new/"
 # yolowt_path = "Model_wt/mcdonald_yolo_new.pt"
